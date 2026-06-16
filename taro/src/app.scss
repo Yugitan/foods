@@ -1,0 +1,305 @@
+// Design tokens & global layout (750rpx)
+page {
+  --moss-green: #6b8e6f;
+  --leaf-green: #8fbc8f;
+  --earth-brown: #a68a64;
+  --sky-blue: #9ecfd9;
+  --sage-green: #a8b89d;
+  --warm-cream: #f5f1e8;
+  --soft-white: #fdfcf8;
+  --natural-dark: #3a4a3d;
+  --muted-foreground: #6b7264;
+  --destructive: #c77c5a;
+  --primary: var(--moss-green);
+  --foreground: var(--natural-dark);
+  --border: rgba(107, 142, 111, 0.15);
+  --tab-bar-height: 160rpx;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --page-bottom-padding: calc(var(--tab-bar-height) + var(--safe-bottom) + 32rpx);
+  --page-save-bottom-padding: calc(220rpx + var(--safe-bottom) + 32rpx);
+  --shopping-cart-gap: 8rpx;
+  // Tab 页内容区底部即 tabBar 上沿，仅留小间距，不加 safe-bottom
+  --shopping-cart-bottom: var(--shopping-cart-gap);
+
+  font-size: 32rpx;
+  color: var(--foreground);
+  background: var(--soft-white);
+  height: 100%;
+  box-sizing: border-box;
+}
+
+view,
+text,
+button,
+input {
+  box-sizing: border-box;
+}
+
+// 微信小程序原生组件默认样式重置（避免与 rpx 布局混用导致大小不一致）
+button {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+
+  &::after {
+    border: none;
+  }
+}
+
+input,
+textarea {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  min-height: 0;
+}
+
+slider {
+  margin: 0;
+}
+
+checkbox .wx-checkbox-input {
+  width: 36rpx !important;
+  height: 36rpx !important;
+  border-radius: 8rpx !important;
+}
+
+// 二级页面共享顶栏（各页面 wxss 独立加载，公共样式必须放 app.scss）
+.secondary-header {
+  padding-left: 48rpx;
+  padding-bottom: 32rpx;
+  background: linear-gradient(to bottom, #fdfcf8 60%, transparent);
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.header-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.header-row {
+  display: flex;
+  gap: 24rpx;
+  align-items: flex-start;
+}
+
+.back-round {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.page-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  display: block;
+}
+
+.page-sub {
+  font-size: 28rpx;
+  display: block;
+  margin-top: 8rpx;
+}
+
+.page-gradient {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8f0e3 0%, #fdfcf8 45%, #f5f1e8 100%);
+}
+
+.page-scroll {
+  min-height: 100vh;
+  padding-bottom: var(--page-bottom-padding);
+}
+
+.page-secondary {
+  min-height: 100vh;
+  padding-bottom: var(--page-save-bottom-padding);
+}
+
+.secondary-page-body {
+  animation: secondary-page-enter 0.28s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+@keyframes secondary-page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(24rpx);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(107, 142, 111, 0.15);
+  border-radius: 48rpx;
+  box-shadow: 0 16rpx 48rpx rgba(107, 142, 111, 0.1);
+}
+
+.glass-card-sm {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(107, 142, 111, 0.1);
+  border-radius: 32rpx;
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-destructive {
+  color: var(--destructive);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border-radius: 32rpx;
+  font-weight: 500;
+  border: none;
+}
+
+.btn-primary[disabled] {
+  opacity: 0.5;
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--foreground);
+  border: 2px solid rgba(107, 142, 111, 0.2);
+  border-radius: 32rpx;
+}
+
+.btn-destructive-outline {
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--destructive);
+  border: 2px solid rgba(199, 124, 90, 0.2);
+  border-radius: 32rpx;
+}
+
+.input-field {
+  height: 96rpx;
+  padding: 0 32rpx;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(107, 142, 111, 0.15);
+  border-radius: 32rpx;
+  font-size: 32rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.fixed-bottom-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 32rpx;
+  padding-bottom: calc(32rpx + var(--safe-bottom));
+  background: linear-gradient(to top, #fdfcf8 70%, transparent);
+  z-index: 100;
+}
+
+.fixed-fab {
+  position: fixed;
+  right: 48rpx;
+  bottom: calc(48rpx + var(--safe-bottom));
+  z-index: 100;
+}
+
+.back-btn {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay-mask {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 200;
+}
+
+.bottom-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 201;
+  background: #fff;
+  border-radius: 48rpx 48rpx 0 0;
+  border-top: 1px solid rgba(107, 142, 111, 0.15);
+  max-height: 72vh;
+}
+
+.dialog-center {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 201;
+  width: 620rpx;
+  max-width: 90vw;
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 48rpx;
+  border: 1px solid rgba(107, 142, 111, 0.2);
+  box-shadow: 0 32rpx 64rpx rgba(0, 0, 0, 0.15);
+}
+
+.dialog-lower {
+  top: auto;
+  bottom: calc(var(--tab-bar-height) + 16rpx);
+  transform: translateX(-50%);
+}
+
+.progress-track {
+  height: 12rpx;
+  background: var(--warm-cream);
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999rpx;
+  transition: width 0.3s ease;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}

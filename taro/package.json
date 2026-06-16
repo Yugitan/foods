@@ -1,0 +1,49 @@
+{
+  "name": "calorie-tracker-weapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "卡律-热量记录 微信小程序",
+  "templateInfo": {
+    "name": "react",
+    "typescript": true
+  },
+  "scripts": {
+    "prebuild:assets": "node ../scripts/generate-tab-icons.mjs",
+    "build:weapp": "npm run prebuild:assets && taro build --type weapp",
+    "dev:weapp": "npm run build:weapp -- --watch",
+    "build": "npm run build:weapp"
+  },
+  "browserslist": [
+    "last 3 versions",
+    "Android >= 4.1",
+    "ios >= 8"
+  ],
+  "dependencies": {
+    "@babel/runtime": "^7.24.0",
+    "@tarojs/components": "3.6.34",
+    "@tarojs/helper": "3.6.34",
+    "@tarojs/plugin-framework-react": "3.6.34",
+    "@tarojs/plugin-platform-weapp": "3.6.34",
+    "@tarojs/react": "3.6.34",
+    "@tarojs/runtime": "3.6.34",
+    "@tarojs/shared": "3.6.34",
+    "@tarojs/taro": "3.6.34",
+    "date-fns": "^3.6.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/preset-react": "^7.24.0",
+    "@tarojs/cli": "3.6.34",
+    "@tarojs/webpack5-runner": "3.6.34",
+    "@types/react": "^18.3.0",
+    "babel-preset-taro": "3.6.34",
+    "sass": "^1.77.0",
+    "typescript": "^5.4.0",
+    "webpack": "5.78.0"
+  },
+  "overrides": {
+    "webpack": "5.78.0"
+  }
+}

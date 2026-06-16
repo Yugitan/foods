@@ -1,0 +1,32 @@
+.calorie-ring {
+  position: relative;
+  flex-shrink: 0;
+  align-self: flex-start;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calorie-ring__gradient {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+
+.calorie-ring__hole {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.calorie-ring__pct {
+  position: relative;
+  z-index: 2;
+  font-size: 36rpx;
+  font-weight: 700;
+}

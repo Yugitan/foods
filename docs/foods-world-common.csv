@@ -1,0 +1,129 @@
+﻿id,name,nameEn,calories,carbs,protein,fat,defaultWeight,imageKey,category,region,source
+food-rice-white,白米饭,"White rice, cooked",130,28.2,2.7,0.3,150,foods/white-rice.webp,主食,东亚/全球,USDA
+food-rice-brown,糙米饭,"Brown rice, cooked",111,23,2.6,0.9,150,foods/brown-rice.webp,主食,东亚/全球,USDA
+food-bread-white,白面包,White bread,265,49,9,3.2,60,foods/white-bread.webp,主食,欧美,USDA
+food-baguette,法棍,French baguette,274,56,9,1.2,80,foods/baguette.webp,主食,法国,估算
+food-naan,馕/印度烤饼,Naan bread,310,50,9,8,90,foods/naan.webp,主食,南亚/中东,估算
+food-tortilla-corn,玉米饼,Corn tortilla,218,45,5.7,2.9,50,foods/corn-tortilla.webp,主食,墨西哥,USDA
+food-pasta-cooked,意面(熟),"Pasta, cooked",157,30.7,5.8,0.9,200,foods/pasta.webp,主食,意大利,USDA
+food-udon,乌冬面(熟),"Udon noodles, cooked",105,21.5,2.6,0.2,200,foods/udon.webp,主食,日本,估算
+food-ramen-noodle,拉面(面饼熟),"Ramen noodles, cooked",138,25,4.5,2.1,200,foods/ramen-noodles.webp,主食,日本,估算
+food-pho-noodle,越南河粉(熟),"Rice noodles, cooked",109,24,1.8,0.2,200,foods/pho-noodles.webp,主食,越南,估算
+food-quinoa,藜麦(熟),"Quinoa, cooked",120,21.3,4.4,1.9,150,foods/quinoa.webp,主食,南美,USDA
+food-couscous,古斯米(熟),"Couscous, cooked",112,23.2,3.8,0.2,150,foods/couscous.webp,主食,北非/中东,USDA
+food-oats,燕麦片(干),"Rolled oats, dry",389,66,17,7,50,foods/oats.webp,主食,全球,USDA
+food-dumpling-pork,猪肉水饺,Pork dumplings,230,28,9,9,120,foods/pork-dumpling.webp,主食,中国,估算
+food-fried-rice,蛋炒饭,Fried rice,168,28,5,4.5,200,foods/fried-rice.webp,主食,中国/东亚,估算
+food-paella,西班牙海鲜饭,Paella,156,22,8,4.5,250,foods/paella.webp,主食,西班牙,估算
+food-sushi-roll,寿司卷,Sushi roll,150,28,5,2,120,foods/sushi-roll.webp,主食,日本,估算
+food-chicken-breast,鸡胸肉,"Chicken breast, cooked",165,0,31,3.6,150,foods/chicken-breast.webp,肉类,全球,USDA
+food-chicken-thigh,鸡腿肉,"Chicken thigh, cooked",209,0,26,11,150,foods/chicken-thigh.webp,肉类,全球,USDA
+food-beef-lean,瘦牛肉,"Beef, lean, cooked",250,0,26,15,150,foods/beef.webp,肉类,全球,USDA
+food-steak-sirloin,西冷牛排,Sirloin steak,271,0,25,18,200,foods/sirloin-steak.webp,肉类,欧美,USDA
+food-lamb-chop,羊排,"Lamb chop, cooked",294,0,24,21,150,foods/lamb-chop.webp,肉类,中东/地中海,USDA
+food-pork-loin,猪里脊,"Pork loin, cooked",242,0,27,14,150,foods/pork-loin.webp,肉类,全球,USDA
+food-char-siu,叉烧,Char siu,220,12,18,11,100,foods/char-siu.webp,肉类,中国,估算
+food-peking-duck,烤鸭,Roast duck,337,0,19,28,100,foods/roast-duck.webp,肉类,中国,估算
+food-sausage-pork,猪肉香肠,Pork sausage,301,2,12,27,80,foods/pork-sausage.webp,肉类,欧美,USDA
+food-bacon,培根,"Bacon, cooked",541,1.4,37,42,30,foods/bacon.webp,肉类,欧美,USDA
+food-ham,火腿,"Ham, sliced",145,1.5,21,6,50,foods/ham.webp,肉类,全球,USDA
+food-kebab-lamb,羊肉串,Lamb kebab,280,2,22,20,100,foods/lamb-kebab.webp,肉类,中东/中亚,估算
+food-schnitzel,炸猪排,Pork schnitzel,280,15,18,16,150,foods/schnitzel.webp,肉类,德国/奥地利,估算
+food-salmon,三文鱼,"Salmon, cooked",208,0,20,13,120,foods/salmon.webp,海鲜,全球,USDA
+food-tuna,金枪鱼,"Tuna, cooked",184,0,30,6,120,foods/tuna.webp,海鲜,全球,USDA
+food-cod,鳕鱼,"Cod, cooked",105,0,23,0.9,150,foods/cod.webp,海鲜,欧美,USDA
+food-shrimp,虾仁,"Shrimp, cooked",99,0.2,24,0.3,100,foods/shrimp.webp,海鲜,全球,USDA
+food-crab,蟹肉,Crab meat,97,0,20,1.5,100,foods/crab.webp,海鲜,全球,USDA
+food-lobster,龙虾肉,"Lobster, cooked",89,0,19,0.9,100,foods/lobster.webp,海鲜,全球,USDA
+food-oyster,生蚝,Oysters,68,3.9,7,2.5,100,foods/oyster.webp,海鲜,全球,USDA
+food-sashimi-salmon,三文鱼刺身,Salmon sashimi,142,0,20,6.3,100,foods/salmon-sashimi.webp,海鲜,日本,USDA
+food-fish-chips,炸鱼薯条(鱼),Battered fish,232,12,15,14,150,foods/battered-fish.webp,海鲜,英国,估算
+food-broccoli,西兰花,"Broccoli, cooked",34,7,2.8,0.4,150,foods/broccoli.webp,蔬菜,全球,USDA
+food-spinach,菠菜,"Spinach, cooked",23,3.6,2.9,0.4,150,foods/spinach.webp,蔬菜,全球,USDA
+food-tomato,番茄,"Tomato, raw",18,3.9,0.9,0.2,150,foods/tomato.webp,蔬菜,全球,USDA
+food-cucumber,黄瓜,"Cucumber, raw",15,3.6,0.7,0.1,150,foods/cucumber.webp,蔬菜,全球,USDA
+food-carrot,胡萝卜,"Carrot, raw",41,9.6,0.9,0.2,100,foods/carrot.webp,蔬菜,全球,USDA
+food-potato-boiled,土豆(煮),"Potato, boiled",87,20,1.9,0.1,150,foods/potato.webp,蔬菜,全球,USDA
+food-sweet-potato,红薯,"Sweet potato, baked",86,20,1.6,0.1,150,foods/sweet-potato.webp,主食,全球,USDA
+food-avocado,牛油果,Avocado,160,8.5,2,15,80,foods/avocado.webp,水果,墨西哥/全球,USDA
+food-eggplant,茄子,"Eggplant, cooked",35,8.7,0.8,0.2,150,foods/eggplant.webp,蔬菜,全球,USDA
+food-mushroom,蘑菇,"Mushrooms, cooked",28,5.3,3.6,0.3,100,foods/mushroom.webp,蔬菜,全球,USDA
+food-kimchi,韩式泡菜,Kimchi,24,4,1.6,0.5,50,foods/kimchi.webp,蔬菜,韩国,估算
+food-hummus,鹰嘴豆泥,Hummus,166,14,8,9.6,50,foods/hummus.webp,豆制品,中东,USDA
+food-greek-salad,希腊沙拉,Greek salad,90,6,4,6,200,foods/greek-salad.webp,蔬菜,希腊,估算
+food-banana,香蕉,Banana,89,23,1.1,0.3,100,foods/banana.webp,水果,全球,USDA
+food-apple,苹果,Apple,52,14,0.3,0.2,150,foods/apple.webp,水果,全球,USDA
+food-orange,橙子,Orange,47,12,0.9,0.1,150,foods/orange.webp,水果,全球,USDA
+food-grape,葡萄,Grapes,69,18,0.7,0.2,100,foods/grape.webp,水果,全球,USDA
+food-strawberry,草莓,Strawberries,32,7.7,0.7,0.3,100,foods/strawberry.webp,水果,全球,USDA
+food-blueberry,蓝莓,Blueberries,57,14,0.7,0.3,80,foods/blueberry.webp,水果,全球,USDA
+food-mango,芒果,Mango,60,15,0.8,0.4,150,foods/mango.webp,水果,热带,USDA
+food-pineapple,菠萝,Pineapple,50,13,0.5,0.1,150,foods/pineapple.webp,水果,热带,USDA
+food-watermelon,西瓜,Watermelon,30,7.6,0.6,0.2,200,foods/watermelon.webp,水果,全球,USDA
+food-durian,榴莲,Durian,147,27,1.5,5.3,100,foods/durian.webp,水果,东南亚,中国食物成分表
+food-lychee,荔枝,Lychee,66,17,0.8,0.4,100,foods/lychee.webp,水果,中国,估算
+food-egg-whole,鸡蛋,"Egg, whole, cooked",155,1.1,13,11,100,foods/egg.webp,蛋类,全球,USDA
+food-egg-white,蛋白,Egg white,52,0.7,11,0.2,100,foods/egg-white.webp,蛋类,全球,USDA
+food-tofu-firm,北豆腐,"Tofu, firm",76,1.9,8.1,4.8,150,foods/tofu.webp,豆制品,东亚,USDA
+food-tempeh,天贝,Tempeh,193,9,20,11,100,foods/tempeh.webp,豆制品,印尼,USDA
+food-edamame,毛豆,Edamame,122,9.9,11,5.2,100,foods/edamame.webp,豆制品,日本,USDA
+food-chickpeas,鹰嘴豆(熟),"Chickpeas, cooked",164,27,8.9,2.6,100,foods/chickpeas.webp,豆制品,中东/印度,USDA
+food-lentils,扁豆(熟),"Lentils, cooked",116,20,9,0.4,150,foods/lentils.webp,豆制品,印度/中东,USDA
+food-black-beans,黑豆(熟),"Black beans, cooked",132,24,8.9,0.5,150,foods/black-beans.webp,豆制品,拉美,USDA
+food-milk-whole,全脂牛奶,Whole milk,63,5,3.2,3.3,250,foods/milk.webp,乳制品,全球,USDA
+food-yogurt-plain,原味酸奶,"Yogurt, plain",59,3.6,10,0.4,150,foods/yogurt.webp,乳制品,全球,USDA
+food-cheese-cheddar,切达奶酪,Cheddar cheese,403,1.3,25,33,30,foods/cheddar.webp,乳制品,欧美,USDA
+food-mozzarella,马苏里拉奶酪,Mozzarella,280,3.1,28,17,30,foods/mozzarella.webp,乳制品,意大利,USDA
+food-feta,菲达奶酪,Feta cheese,264,4.1,14,21,30,foods/feta.webp,乳制品,希腊,USDA
+food-butter,黄油,Butter,717,0.1,0.9,81,10,foods/butter.webp,乳制品,全球,USDA
+food-almond,杏仁,Almonds,579,22,21,50,30,foods/almond.webp,坚果,全球,USDA
+food-walnut,核桃,Walnuts,654,14,15,65,30,foods/walnut.webp,坚果,全球,USDA
+food-peanut,花生,Peanuts,567,16,26,49,30,foods/peanut.webp,坚果,全球,USDA
+food-cashew,腰果,Cashews,553,30,18,44,30,foods/cashew.webp,坚果,全球,USDA
+food-coffee-black,黑咖啡,Black coffee,2,0,0.3,0,250,foods/black-coffee.webp,饮品,全球,USDA
+food-tea-green,绿茶(无糖),Green tea,1,0,0,0,250,foods/green-tea.webp,饮品,东亚,估算
+food-soy-milk,豆浆(无糖),"Soy milk, unsweetened",33,1.6,3.3,1.8,250,foods/soy-milk.webp,饮品,中国,估算
+food-orange-juice,橙汁,Orange juice,45,10,0.7,0.2,250,foods/orange-juice.webp,饮品,全球,USDA
+food-coconut-water,椰子水,Coconut water,19,3.7,0.7,0.2,250,foods/coconut-water.webp,饮品,热带,USDA
+food-beer,啤酒,Beer,43,3.6,0.5,0,330,foods/beer.webp,饮品,全球,USDA
+food-wine-red,红葡萄酒,Red wine,85,2.6,0.1,0,150,foods/red-wine.webp,饮品,全球,USDA
+food-burger-beef,牛肉汉堡,Beef burger,295,24,17,14,200,foods/beef-burger.webp,快餐,美国,估算
+food-hot-dog,热狗,Hot dog,290,18,10,20,120,foods/hot-dog.webp,快餐,美国,估算
+food-pizza-margherita,玛格丽特披萨,Margherita pizza,266,33,11,10,150,foods/pizza-margherita.webp,快餐,意大利,估算
+food-french-fries,炸薯条,French fries,312,41,3.4,15,100,foods/french-fries.webp,快餐,全球,USDA
+food-fried-chicken,炸鸡,Fried chicken,260,10,22,14,150,foods/fried-chicken.webp,快餐,美国/全球,估算
+food-taco-beef,牛肉塔可,Beef taco,226,20,9,12,120,foods/beef-taco.webp,快餐,墨西哥,估算
+food-burrito,墨西哥卷饼,Burrito,206,28,8,7,250,foods/burrito.webp,快餐,墨西哥,估算
+food-sandwich-club,总会三明治,Club sandwich,220,22,12,9,180,foods/club-sandwich.webp,快餐,欧美,估算
+food-instant-noodles,方便面(面饼),"Instant noodles, dry",436,60,9,18,85,foods/instant-noodles.webp,快餐,全球,估算
+food-chocolate-dark,黑巧克力,Dark chocolate,546,61,4.9,31,30,foods/dark-chocolate.webp,甜点,全球,USDA
+food-ice-cream-vanilla,香草冰淇淋,Vanilla ice cream,207,24,3.5,11,80,foods/vanilla-ice-cream.webp,甜点,全球,USDA
+food-cheesecake,芝士蛋糕,Cheesecake,321,26,5.5,23,100,foods/cheesecake.webp,甜点,美国,估算
+food-tiramisu,提拉米苏,Tiramisu,305,35,5,15,100,foods/tiramisu.webp,甜点,意大利,估算
+food-mochi,麻薯/糯米糍,Mochi,235,53,3,0.5,50,foods/mochi.webp,甜点,日本,估算
+food-croissant,可颂,Croissant,406,45,8.2,21,60,foods/croissant.webp,甜点,法国,USDA
+food-donut,甜甜圈,Donut,421,48,5,23,60,foods/donut.webp,甜点,美国,估算
+food-mapo-tofu,麻婆豆腐,Mapo tofu,120,5,8,8,200,foods/mapo-tofu.webp,小吃,中国,估算
+food-kung-pao-chicken,宫保鸡丁,Kung pao chicken,160,8,14,8,200,foods/kung-pao-chicken.webp,小吃,中国,估算
+food-pad-thai,泰式炒河粉,Pad thai,180,28,7,5,250,foods/pad-thai.webp,小吃,泰国,估算
+food-green-curry,泰式绿咖喱,Green curry,140,6,8,10,250,foods/green-curry.webp,汤羹,泰国,估算
+food-tom-yum,冬阴功汤,Tom yum soup,55,5,6,2,300,foods/tom-yum.webp,汤羹,泰国,估算
+food-miso-soup,味噌汤,Miso soup,40,5,3,1.2,200,foods/miso-soup.webp,汤羹,日本,估算
+food-pho-soup,越南河粉(含汤),Pho,95,12,6,2.5,400,foods/pho.webp,汤羹,越南,估算
+food-borscht,罗宋汤,Borscht,65,8,3,2.5,300,foods/borscht.webp,汤羹,俄罗斯/东欧,估算
+food-curry-chicken,印度咖喱鸡,Chicken curry,150,8,12,8,250,foods/chicken-curry.webp,小吃,印度,估算
+food-biryani,印度香饭,Biryani,175,28,7,5,250,foods/biryani.webp,主食,印度,估算
+food-samosa,萨莫萨三角饺,Samosa,262,24,5,16,80,foods/samosa.webp,小吃,印度,估算
+food-falafel,炸豆丸子,Falafel,333,32,13,18,80,foods/falafel.webp,小吃,中东,估算
+food-shawarma,沙威玛,Shawarma,210,18,14,9,200,foods/shawarma.webp,小吃,中东,估算
+food-spring-roll,春卷(炸),"Spring roll, fried",231,27,5,11,80,foods/spring-roll.webp,小吃,中国/东南亚,估算
+food-gyoza,煎饺,Gyoza,210,26,8,8,100,foods/gyoza.webp,小吃,日本,估算
+food-onigiri,饭团,Onigiri,170,35,4,1.5,100,foods/onigiri.webp,小吃,日本,估算
+food-bibimbap,石锅拌饭,Bibimbap,130,22,5,3,350,foods/bibimbap.webp,主食,韩国,估算
+food-kimchi-jjigae,泡菜汤,Kimchi stew,85,6,6,4,300,foods/kimchi-stew.webp,汤羹,韩国,估算
+food-jollof-rice,西非乔洛夫饭,Jollof rice,165,30,4,4,250,foods/jollof-rice.webp,主食,西非,估算
+food-injera,英吉拉饼,Injera,196,39,6,1,100,foods/injera.webp,主食,埃塞俄比亚,估算
+food-olive-oil,橄榄油,Olive oil,884,0,0,100,10,foods/olive-oil.webp,油脂调料,地中海,USDA
+food-soy-sauce,酱油,Soy sauce,53,4.9,8,0.1,15,foods/soy-sauce.webp,油脂调料,东亚,USDA
+food-peanut-butter,花生酱,Peanut butter,588,20,25,50,20,foods/peanut-butter.webp,油脂调料,全球,USDA
+food-honey,蜂蜜,Honey,304,82,0.3,0,15,foods/honey.webp,油脂调料,全球,USDA

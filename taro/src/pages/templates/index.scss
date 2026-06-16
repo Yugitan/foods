@@ -1,0 +1,53 @@
+.templates-scroll {
+  padding: 0 48rpx 240rpx;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 160rpx 48rpx;
+}
+
+.empty-icon {
+  width: 192rpx;
+  height: 192rpx;
+  border-radius: 50%;
+  background: rgba(107, 142, 111, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 48rpx;
+}
+
+.empty-title {
+  font-size: 36rpx;
+  font-weight: 500;
+  margin-bottom: 16rpx;
+}
+
+.empty-desc {
+  text-align: center;
+  font-size: 28rpx;
+  max-width: 480rpx;
+  margin-bottom: 16rpx;
+}
+
+.fab-btn {
+  width: 128rpx;
+  height: 128rpx;
+  border-radius: 50%;
+  background: #6b8e6f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  box-shadow: 0 16rpx 48rpx rgba(107, 142, 111, 0.4);
+}
+
+.create-btn {
+  margin-top: 48rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  padding: 0 48rpx;
+}

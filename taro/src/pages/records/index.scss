@@ -1,0 +1,128 @@
+.records-scroll {
+  padding-top: calc(32rpx + env(safe-area-inset-top));
+}
+
+.capsule-calendar-btn {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.records-header {
+  padding: 32rpx 48rpx 48rpx;
+}
+
+.records-header .header-row {
+  margin-bottom: 16rpx;
+}
+
+.date-row {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 20rpx 28rpx;
+}
+
+.date-row-icon {
+  width: 72rpx;
+  height: 72rpx;
+  flex-shrink: 0;
+}
+
+.date-label {
+  flex: 1;
+  font-size: 30rpx;
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+.date-chevron {
+  flex-shrink: 0;
+  opacity: 0.45;
+}
+
+.stats-card {
+  margin: 0 48rpx 32rpx;
+  padding: 36rpx 40rpx;
+}
+
+.stats-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32rpx;
+}
+
+.count-badge {
+  font-size: 24rpx;
+  padding: 8rpx 16rpx;
+  background: rgba(107, 142, 111, 0.1);
+  color: #6b8e6f;
+  border-radius: 16rpx;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16rpx;
+}
+
+.stat-cell {
+  text-align: center;
+}
+
+.stat-num {
+  font-size: 40rpx;
+  font-weight: 700;
+  display: block;
+}
+
+.stat-num.leaf {
+  color: #8fbc8f;
+}
+
+.stat-num.sky {
+  color: #9ecfd9;
+}
+
+.stat-num.earth {
+  color: #a68a64;
+}
+
+.stat-label {
+  font-size: 22rpx;
+  margin-top: 8rpx;
+  display: block;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 160rpx 48rpx;
+}
+
+.empty-icon {
+  width: 192rpx;
+  height: 192rpx;
+  border-radius: 50%;
+  background: rgba(107, 142, 111, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 48rpx;
+}
+
+.empty-title {
+  font-size: 36rpx;
+  font-weight: 500;
+  margin-bottom: 16rpx;
+}
+
+.empty-desc {
+  text-align: center;
+  font-size: 28rpx;
+  max-width: 480rpx;
+}

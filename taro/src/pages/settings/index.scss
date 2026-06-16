@@ -1,0 +1,166 @@
+.settings-scroll {
+  height: 100vh;
+  padding-bottom: 48rpx;
+}
+
+.avatar-card {
+  padding: 48rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 48rpx 32rpx;
+}
+
+.avatar-wrap {
+  position: relative;
+  margin-bottom: 24rpx;
+  cursor: pointer;
+}
+
+.settings-avatar {
+  width: 192rpx;
+  height: 192rpx;
+  border: 4px solid rgba(107, 142, 111, 0.2);
+}
+
+.camera-btn {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  background-color: var(--soft-white, #fdfcf8);
+  border: 2rpx solid rgba(107, 142, 111, 0.22);
+  box-shadow: 0 6rpx 20rpx rgba(58, 74, 61, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+  z-index: 2;
+  overflow: visible;
+}
+
+.avatar-hint {
+  font-size: 28rpx;
+}
+
+.avatar-error {
+  font-size: 24rpx;
+  margin-top: 8rpx;
+}
+
+.form-card {
+  padding: 48rpx;
+  margin: 0 48rpx 32rpx;
+}
+
+.form-title {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  font-size: 36rpx;
+  font-weight: 700;
+  margin-bottom: 40rpx;
+}
+
+.field-block {
+  margin-bottom: 40rpx;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 24rpx;
+  font-weight: 500;
+}
+
+.gender-row {
+  display: flex;
+  gap: 24rpx;
+}
+
+.gender-option {
+  flex: 1;
+  text-align: center;
+  padding: 24rpx;
+  border-radius: 32rpx;
+  border: 2px solid rgba(107, 142, 111, 0.15);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.gender-option.active {
+  border-color: #6b8e6f;
+  background: rgba(107, 142, 111, 0.1);
+}
+
+.field-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12rpx;
+  font-size: 24rpx;
+}
+
+.input-field.error {
+  border-color: #c77c5a;
+}
+
+.slider-field {
+  margin-bottom: 40rpx;
+}
+
+.slider-label-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16rpx;
+}
+
+.slider-val {
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.bmi-card {
+  padding: 48rpx;
+  margin: 0 48rpx 32rpx;
+  background: linear-gradient(135deg, rgba(107, 142, 111, 0.1), rgba(143, 188, 143, 0.1));
+}
+
+.bmi-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bmi-val {
+  font-size: 72rpx;
+  font-weight: 700;
+  display: block;
+  margin-top: 8rpx;
+}
+
+.bmi-right {
+  text-align: right;
+}
+
+.bmi-status {
+  font-size: 36rpx;
+  font-weight: 700;
+  display: block;
+  margin-top: 8rpx;
+}
+
+.bmi-tip {
+  margin-top: 32rpx;
+  padding: 24rpx;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 24rpx;
+  font-size: 24rpx;
+}
+
+.save-btn {
+  width: 100%;
+  height: 112rpx;
+  line-height: 112rpx;
+  font-size: 36rpx;
+}

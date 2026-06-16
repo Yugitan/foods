@@ -1,0 +1,28 @@
+.progress-track {
+  height: 12rpx;
+  background: #f5f1e8;
+  border-radius: 999rpx;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999rpx;
+  transition: width 0.3s ease;
+}
+
+.fill-primary {
+  background: #6b8e6f;
+}
+
+.fill-leaf {
+  background: #8fbc8f;
+}
+
+.fill-sky {
+  background: #9ecfd9;
+}
+
+.fill-earth {
+  background: #a68a64;
+}

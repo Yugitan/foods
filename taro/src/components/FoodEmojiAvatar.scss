@@ -1,0 +1,17 @@
+.food-emoji {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8f0e3 0%, #f0f5ec 50%, #f5f1e8 100%);
+}
+
+.food-emoji.card .food-emoji__char {
+  font-size: 136rpx;
+  line-height: 1;
+}
+
+.food-emoji.compact .food-emoji__char {
+  font-size: 56rpx;
+}

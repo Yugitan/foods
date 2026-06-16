@@ -1,0 +1,59 @@
+@import './FoodWeightDialog.scss';
+
+.edit-dialog {
+  padding-bottom: 32rpx;
+}
+
+.edit-header {
+  padding: 48rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.edit-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.edit-sub {
+  font-size: 28rpx;
+}
+
+.edit-close {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  background: rgba(245, 241, 232, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-body {
+  padding: 0 48rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.diff-hint {
+  display: flex;
+  justify-content: space-between;
+  padding: 24rpx;
+  background: rgba(107, 142, 111, 0.05);
+  border-radius: 24rpx;
+  font-size: 24rpx;
+}
+
+.diff-value.up {
+  color: #ff9500;
+  font-weight: 700;
+}
+
+.diff-value.down {
+  color: #8fbc8f;
+  font-weight: 700;
+}
